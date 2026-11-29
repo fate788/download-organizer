@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="预览文件去向、处理同名冲突，再撤销本次整理。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+  <title>下载文件整理器</title>
+</head>
+<body>
+  <main class="frame">
+    <header class="heading">
+      <div class="heading-icon" aria-hidden="true"><span class="folder-icon"></span></div>
+      <div><h1>下载文件整理器</h1><p>把课件、图片和压缩包归到各自的文件夹。</p></div>
+      <span class="mode">网页示例</span>
+    </header>
+    <section class="workspace" aria-labelledby="directory-title">
+      <header class="toolbar">
+        <div class="directory">
+          <span class="folder-icon small" aria-hidden="true"></span>
+          <div><strong id="directory-title">下载整理示例</strong><small id="directory-path">示例目录 / 下载文件</small></div>
+        </div>
+        <div class="operations">
+          <button type="button" class="button light" id="reset">重置示例</button>
+          <button type="button" class="button light" id="undo" disabled>撤销整理</button>
+          <button type="button" class="button primary" id="apply">整理 4 项</button>
+        </div>
+      </header>
+      <div class="body">
+        <nav class="folders" aria-label="示例文件夹">
+          <h2>目录</h2>
+          <button type="button" data-view="root" aria-pressed="true"><span class="folder-icon tiny" aria-hidden="true"></span>源目录 <span id="root-count"></span></button>
+          <button type="button" data-view="文档" aria-pressed="false"><span class="folder-icon tiny" aria-hidden="true"></span>文档 <span data-count="文档"></span></button>
+          <button type="button" data-view="图片" aria-pressed="false"><span class="folder-icon tiny" aria-hidden="true"></span>图片 <span data-count="图片"></span></button>
+          <button type="button" data-view="压缩包" aria-pressed="false"><span class="folder-icon tiny" aria-hidden="true"></span>压缩包 <span data-count="压缩包"></span></button>
+        </nav>
+        <section class="files" aria-labelledby="files-title">
+          <header class="files-head">
+            <h2 id="files-title">文件预览</h2>
+            <div id="summary" class="summary"></div>
+          </header>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">文件名</th><th scope="col">目标文件夹</th><th scope="col">状态</th></tr></thead>
+              <tbody id="entries"></tbody>
+            </table>
+          </div>
+          <p class="status" id="status" role="status" aria-live="polite">正在显示示例文件。</p>
+        </section>
+      </div>
+    </section>
+    <p class="foot">网页操作只影响示例。Windows 版可整理你选中的实际目录。</p>
+  </main>
+  <dialog id="confirm" aria-labelledby="confirm-heading">
+    <form method="dialog">
+      <h2 id="confirm-heading">整理示例文件？</h2>
+      <p>4 个文件会移到分类目录。同名文件和正在下载的文件留在原处。</p>
+      <div class="dialog-actions"><button value="cancel" class="button light" autofocus>取消</button><button value="apply" class="button primary">确认整理</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,75 @@
+{
+  "platform": "win32",
+  "fileOperations": {
+    "realFilesMoved": 3,
+    "realFilesRestored": 3,
+    "hashesAfterUndoMatch": true,
+    "readOnlyPreview": true,
+    "existingTargetsUntouched": true,
+    "nestedAndUnsupportedFilesSkipped": true
+  },
+  "preservation": {
+    "stalePreviewSkipped": true,
+    "targetAppearingAfterPreviewPreserved": true,
+    "undoCollisionPreservesBoth": true
+  },
+  "junctionSafety": {
+    "targetJunctionRejected": true,
+    "junctionTargetContentsUnchanged": true
+  },
+  "nativeSharingFailure": {
+    "openedWithoutDeleteShare": true,
+    "failedFilesPreserved": true,
+    "otherFilesRestored": 2
+  },
+  "interruptionRecovery": {
+    "newProcessInterrupted": true,
+    "crashRecoveredMoves": 1,
+    "crashUndoHashesMatch": true,
+    "alreadyRestoredRecoveredAfterUndoCrash": 1
+  },
+  "packaged": {
+    "exitCode": 0,
+    "hashesAfterUndoMatch": true,
+    "internalReport": {
+      "gui_created": true,
+      "window_withdrawn": true,
+      "preview": {
+        "ready": 4,
+        "conflict": 1,
+        "skipped": 2
+      },
+      "tree_rows": 7,
+      "apply": {
+        "moved": 4,
+        "skipped": 3,
+        "failed": 0
+      },
+      "undo": {
+        "restored": 4,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hashes_before": {
+        "参考资料.zip": "d7247559ae66e8e155b668035889f57f3e49841b8c57cc28e0e44b21279539f4",
+        "报名须知.pdf": "c1e64c1669da396832a03fca5fa7bd2a0e61900fb68ddbc737e71aaf11a2460b",
+        "校园夜景.png": "9a53815b26e2ed7268fe168f702fb66cb46c3dc746aa07d55471cafa75db52a3",
+        "正在下载.crdownload": "5771134b7286e618aacfdd7de3ecd9a95b9c54fe3d1d3ee2806e4e57dace2f01",
+        "活动预算.csv": "29937d5d311d9cfddd192538c424b27ee2e29f850fba8891e9300f69346afe83",
+        "资料清单.txt": "0d7850c13e38a79958190591f1783fdd05674d6d02214358ead20c3b70d4799e",
+        "文档/报名须知.pdf": "1237cabd5ed7d70bef3724b1cfd2fc3fc28a2ab8a99be8321afbc924e73abae5"
+      },
+      "hashes_after": {
+        "参考资料.zip": "d7247559ae66e8e155b668035889f57f3e49841b8c57cc28e0e44b21279539f4",
+        "报名须知.pdf": "c1e64c1669da396832a03fca5fa7bd2a0e61900fb68ddbc737e71aaf11a2460b",
+        "校园夜景.png": "9a53815b26e2ed7268fe168f702fb66cb46c3dc746aa07d55471cafa75db52a3",
+        "正在下载.crdownload": "5771134b7286e618aacfdd7de3ecd9a95b9c54fe3d1d3ee2806e4e57dace2f01",
+        "活动预算.csv": "29937d5d311d9cfddd192538c424b27ee2e29f850fba8891e9300f69346afe83",
+        "资料清单.txt": "0d7850c13e38a79958190591f1783fdd05674d6d02214358ead20c3b70d4799e",
+        "文档/报名须知.pdf": "1237cabd5ed7d70bef3724b1cfd2fc3fc28a2ab8a99be8321afbc924e73abae5"
+      },
+      "ok": true
+    },
+    "exeSha256": "d35101a01c5256e6674c5a610fb79573ed3316108edf80f33508b14d0a31f7da"
+  }
+}
