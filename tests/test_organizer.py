@@ -112,7 +112,7 @@ class OrganizerTests(unittest.TestCase):
         completed = []
 
         def fail_first(source, destination, identity):
-            if source == first:
+            if source.name == first.name:
                 raise PermissionError("locked for regression")
             return real_move(source, destination, identity)
 
